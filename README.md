@@ -25,7 +25,7 @@ This methods are my ways when experiencing conflict towards work mates or collab
 
 ### Character Designs
 CORA NARA
-![Cadaver Character Sheet]([assets/img/Cora Nara Cadaver Sheet.png](https://github.com/maenardadriano-ui/Portfolio/blob/b5d0ba048fc739c4d275efb26f8da3db0714b639/assets/img/Cora%20Nara%20Cadaver%20Sheet.png)
+![Cadaver Character Sheet](https://github.com/maenardadriano-ui/Portfolio/blob/b5d0ba048fc739c4d275efb26f8da3db0714b639/assets/img/Cora%20Nara%20Cadaver%20Sheet.png)
 ![Lady Frog Character Sheet](https://github.com/maenardadriano-ui/Portfolio/blob/b5d0ba048fc739c4d275efb26f8da3db0714b639/assets/img/Cora%20Nara%20Lady%20Frog%20Sheet.png)
 
 MIST ALTERNATE
@@ -36,10 +36,19 @@ YALIA
 
 ### Game Concept
 
+![Game Poster](assets/img/dk6bjys-9674bd2e-7e91-412c-bf28-d627715e21ec.png)
 Game Idea is a Pixelated, Puzzle, Side scroller, Platformer, 4-Player, RPG game.. 4 Heroes co-op game, can play solo or add bots to play with Description: You can play the game Solo or with Friends. Game is with lots of platforms and a bit of puzzles. Heroes to choose are based on the difficulty; Paladin for Easy, Knight for Normal, Mage for Hard and Berserker for Insane. Controls: The game will have Jump, Dodge, Attack and Ability buttons. Hud: The Hud will be at top with the Characters profiles, Health for each character, Mana Meter for the characters Special Abilities, and Mana box to fill in items for Characters passive. Heroes consist of; Paladin- has the most health and most Mana. His ability is he can heal himself and specific character in need. His healing ability can also be used as projectile when allies are far away. Knight- has less than to the Paladin and half the mana. His ability is to throw thunderbolts at enemies and boosting his allies with Buffs randomly;
 
+### Game MAP
+![Map Hub](assets/img/Map_Hub.jpg)
+![Map](assets/img/Map.jpg)
+![Guild](assets/img/Map_Guild.jpg)
+![Potion Shop](assets/img/Map_Potion.jpg)
+![Tavern](assets/img/Map_Tavern.jpg)
 
-
+### Game Characters
+![Character Condition](assets/img/Character_Condition.jpg)
+![Character UI](assets/img/Character_UI.jpg)
 
 ## Talks & Lectures
 - Causality: The new science of an old question - GSP Seminar, Fall 2021
