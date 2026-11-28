@@ -35,8 +35,8 @@ YALIA
 ![Fina Proudmore](https://github.com/maenardadriano-ui/Portfolio/blob/b5d0ba048fc739c4d275efb26f8da3db0714b639/assets/img/Yalia%20Character%20Sheet.png)
 
 ### Game Concept
-
-[Game Poster](assets/img/dk6bjys-9674bd2e-7e91-412c-bf28-d627715e21ec.png)
+### GAME POSTER
+![Game Poster](assets/img/dk6bjys-9674bd2e-7e91-412c-bf28-d627715e21ec.png)
 Game Idea is a Pixelated, Puzzle, Side scroller, Platformer, 4-Player, RPG game.. 4 Heroes co-op game, can play solo or add bots to play with Description: You can play the game Solo or with Friends. Game is with lots of platforms and a bit of puzzles. Heroes to choose are based on the difficulty; Paladin for Easy, Knight for Normal, Mage for Hard and Berserker for Insane. Controls: The game will have Jump, Dodge, Attack and Ability buttons. Hud: The Hud will be at top with the Characters profiles, Health for each character, Mana Meter for the characters Special Abilities, and Mana box to fill in items for Characters passive. Heroes consist of; Paladin- has the most health and most Mana. His ability is he can heal himself and specific character in need. His healing ability can also be used as projectile when allies are far away. Knight- has less than to the Paladin and half the mana. His ability is to throw thunderbolts at enemies and boosting his allies with Buffs randomly;
 
 ### Game MAP
