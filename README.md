@@ -51,9 +51,14 @@ A 4 Heroes co-op game, can play solo or add bots to play with Description: Game 
 **Hud**: The Hud will be at top with the Characters profiles, Health for each character, Mana Meter for the characters Special Abilities, and Mana box to fill in items for Characters passive. 
 
 Heroes consist of;
-**Paladin** has the most health and most Mana. His ability is he can heal himself and specific character in need. **His healing ability** can also be used as projectile when allies are far away. 
+**Paladin** has the most health and most Mana. His ability is he can heal himself and specific character in need. 
+
+**His healing ability** can also be used as projectile when allies are far away. 
+
 **Knight** health has less than to the Paladin and half the mana. **His ability is to throw thunderbolts** at enemies and boosting his allies with strenght buff randomly. 
+
 **The Mage** has more less health than the first two characters yet have the most mana to use her ability. Her main attack are shooting fire balls and **main ability is to cast shield** to either herself or her allies. 
+
 Lastly is **the Berserker** which has the same health as the Mage but less mana of all but has the most damage output of all, **his main ability is to use his rage** and give him durability for a short time. Each time he uses his ability and kills an enemy, he gains bloodlust that brings his health back.
 
 **Game MAP**
@@ -80,7 +85,9 @@ For the Character UI, each character have unique sets of health and stats, from 
 - Some that needs improvement is more knowledge for clothing and item design for specific era's like Steampunk or futuristic tech.
 - My Development Goals that would bring me close to my goal are:
   *Simple coding background knowledge to start.
+  
   *Marketing to spread my passion and works further than just being a local game.
+  
   *Music and sound effects to bring the world to even more light.
 
 ### Contacts
