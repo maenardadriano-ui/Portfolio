@@ -35,11 +35,11 @@ YALIA
 ![Fina Proudmore](https://github.com/maenardadriano-ui/Portfolio/blob/b5d0ba048fc739c4d275efb26f8da3db0714b639/assets/img/Yalia%20Character%20Sheet.png)
 
 ### Game Concept
-### GAME POSTER
+## GAME POSTER
 ![Game Poster](assets/img/dk6bjys-9674bd2e-7e91-412c-bf28-d627715e21ec.png)
 Game Idea is a Pixelated, Puzzle, Side scroller, Platformer, 4-Player, RPG game.. 4 Heroes co-op game, can play solo or add bots to play with Description: You can play the game Solo or with Friends. Game is with lots of platforms and a bit of puzzles. Heroes to choose are based on the difficulty; Paladin for Easy, Knight for Normal, Mage for Hard and Berserker for Insane. Controls: The game will have Jump, Dodge, Attack and Ability buttons. Hud: The Hud will be at top with the Characters profiles, Health for each character, Mana Meter for the characters Special Abilities, and Mana box to fill in items for Characters passive. Heroes consist of; Paladin- has the most health and most Mana. His ability is he can heal himself and specific character in need. His healing ability can also be used as projectile when allies are far away. Knight- has less than to the Paladin and half the mana. His ability is to throw thunderbolts at enemies and boosting his allies with Buffs randomly;
 
-### Game MAP
+## Game MAP
 The map is a point and click method that chooses from 7 locations with different interactions, shops, and NPCs to talk with.
 ![Map Hub](assets/img/Map_Hub.jpg)
 The main map has 5 levels, each that have 4 sub levels with different enemies to deal with before entering the boss level.
@@ -51,13 +51,13 @@ Potion shop is where you can buy health, mana potions and extra buff abilities
 Tavern is where you can rest and restore your health, mana fully, and saving your game 
 ![Tavern](assets/img/Map_Tavern.jpg)
 
-### Game Characters
+## Game Characters
 The Gameplay is a rogue like platformer game. The game can be played by 4 players and each level up automatically doubles each characters stats while enemies gets a slight increase as well. Each character have unique cooldown each time they use their special abilities. When playing single player, you can have bots play with you and have a revive method to bring back players/bots back to fight. 
 ![Character Condition](assets/img/Character_Condition.jpg)
 For the Character UI, each character have unique sets of health and stats, from the Paladin having the most health and mana but long cooldown and the slowest of the group, The knight with medium health and mana with fast agility, Mage with the lowest health but more mana, and lastly the Berserker with the shortest health and mana, yet the fastest and most damage output out of all the group.
 ![Character UI](assets/img/Character_UI.jpg)
 
-## Talks & Lectures
+### MY GOALS CAREER AND DIRECTION
 - Causality: The new science of an old question - GSP Seminar, Fall 2021
 - Guest Lecture: Dimensionality Reduction - Big Data and Machine Learning for Scientific Discovery (PHYS 5336), Spring 2021
 - Guest Lecture: Fourier and Wavelet Transforms - Scientific Computing (PHYS 5315), Fall 2020
