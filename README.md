@@ -11,16 +11,21 @@ Currently the skills I'm trying to **develop is my time management and software 
 ### Works
 **Self Developments Works**
 [Self-Development 1](assets/img/John_Maenard_Adriano_Self_Development_Plan_1.pdf)
+
 This are my method regarding to managing my time and stress to develop self control whenever something overwhelms me or if my mentality is getting worse. Optimizing my productivity and maintain my responsibility by handling my deadlines better and a more healthy sleep schedule.
+
 ![Part 1](assets/img/Part_1.png)
 
 [Self-Development 2](assets/img/John_Maenard_Adriano_Self_Development_Plan_2.pdf)
+
 This methods are my ways when experiencing conflict towards work mates or collaboration with other party. Handling disagreements or interactions by being calm, collective, and letting opinions out than just being a "Yes" man. Able to achieve results by not panicking, maintaining calm to my presentations and not worry to much about my results or being a perfectionist.
+
 ![Part 2](assets/img/Part_2.png)
 
 ### Projects
 
 **Character Designs**
+
 CORA NARA
 ![Cadaver Character Sheet](assets/img/Cora_Nara_Cadaver_Sheet.png)
 ![Lady Frog Character Sheet](assets/img/Cora_Nara_Lady_Frog_Sheet.png)
@@ -34,7 +39,22 @@ YALIA
 ## Game Concept
 **GAME POSTER**
 ![Game Poster](assets/img/dk6bjys-9674bd2e-7e91-412c-bf28-d627715e21ec.png)
-Game Idea is a Pixelated, Puzzle, Side scroller, Platformer, 4-Player, RPG game.. 4 Heroes co-op game, can play solo or add bots to play with Description: You can play the game Solo or with Friends. Game is with lots of platforms and a bit of puzzles. Heroes to choose are based on the difficulty; Paladin for Easy, Knight for Normal, Mage for Hard and Berserker for Insane. Controls: The game will have Jump, Dodge, Attack and Ability buttons. Hud: The Hud will be at top with the Characters profiles, Health for each character, Mana Meter for the characters Special Abilities, and Mana box to fill in items for Characters passive. Heroes consist of; Paladin- has the most health and most Mana. His ability is he can heal himself and specific character in need. His healing ability can also be used as projectile when allies are far away. Knight- has less than to the Paladin and half the mana. His ability is to throw thunderbolts at enemies and boosting his allies with Buffs randomly;
+
+A Rogue like, Pixel, Side scroller, Platformer, Multiplayer game.
+
+A 4 Heroes co-op game, can play solo or add bots to play with Description: Game is with lots of platforms and a bit of puzzles. 
+
+**Heroes to choose** are based on the difficulty; Paladin for Easy, Knight for Normal, Mage for Hard and Berserker for Insane. 
+
+**Controls**: The game will have Jump, Dodge, Attack and Ability buttons. 
+
+**Hud**: The Hud will be at top with the Characters profiles, Health for each character, Mana Meter for the characters Special Abilities, and Mana box to fill in items for Characters passive. 
+
+Heroes consist of;
+**Paladin** has the most health and most Mana. His ability is he can heal himself and specific character in need. **His healing ability** can also be used as projectile when allies are far away. 
+**Knight** health has less than to the Paladin and half the mana. **His ability is to throw thunderbolts** at enemies and boosting his allies with strenght buff randomly. 
+**The Mage** has more less health than the first two characters yet have the most mana to use her ability. Her main attack are shooting fire balls and **main ability is to cast shield** to either herself or her allies. 
+Lastly is **the Berserker** which has the same health as the Mage but less mana of all but has the most damage output of all, **his main ability is to use his rage** and give him durability for a short time. Each time he uses his ability and kills an enemy, he gains bloodlust that brings his health back.
 
 **Game MAP**
 The map is a point and click method that chooses from 7 locations with different interactions, shops, and NPCs to talk with.
@@ -55,14 +75,13 @@ For the Character UI, each character have unique sets of health and stats, from 
 ![Character UI](assets/img/Character_UI.jpg)
 
 ### GOALS
-- Causality: The new science of an old question - GSP Seminar, Fall 2021
-- Guest Lecture: Dimensionality Reduction - Big Data and Machine Learning for Scientific Discovery (PHYS 5336), Spring 2021
-- Guest Lecture: Fourier and Wavelet Transforms - Scientific Computing (PHYS 5315), Fall 2020
-- A Brief Introduction to Optimization - GSP Seminar, Fall 2019
-- Weeks of Welcome Poster Competition - UTD, Fall 2019
-- A Brief Introduction to Networks - GSP Seminar, Spring 2019
-
-- [Data Science YouTube](https://www.youtube.com/channel/UCa9gErQ9AE5jT2DZLjXBIdA)
+- My goal in life is to be included in creating a video game world, creating the characters, and designing structures to bring the game to life.
+- Having knowledge at creating complicated character descriptions and story concept with short stories.
+- Some that needs improvement is more knowledge for clothing and item design for specific era's like Steampunk or futuristic tech.
+- My Development Goals that would bring me close to my goal are:
+  *Simple coding background knowledge to start.
+  *Marketing to spread my passion and works further than just being a local game.
+  *Music and sound effects to bring the world to even more light.
 
 ### Contacts
 **Social Links**
