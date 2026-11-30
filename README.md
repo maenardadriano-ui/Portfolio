@@ -1,6 +1,6 @@
 # John Maenard Adriano's Portfolio
 
-[About Me](#About_Me) | [Works and Journey](#My_Learning_Journey_&_Works) | [Learning Projects](#My_Tech_Learning_&_Projects) | [Career & Direction](#My_Goals_Career_&_Direction) | [Contacts](#Contacts)
+[About Me](#About_Me) | [Works and Journey](#MyLearningJourney&Works) | [Learning Projects](#MyTechLearning&Projects) | [Career & Direction](#MyGoalsCareer&Direction) | [Contacts](#Contacts)
 
 **Introduction**
 Hi! My name is John Maenard Adriano. I am studying Gamification & Design at CIIT college to which I plan to create and design worlds with video games, telling stories and showcasing original character ideas. When I started this course, I believe to the words; Life is like a Video Game. It is very simple yet if you see it as an RPG or source managing or even world building type game, the meaning becomes more and more deeper. I see my world as a Gacha game, everything is by luck. Earn your currency in order to buy what you wanted, can be perfect or defective; Everything is by luck in my world. For me, I'm not really much interested to the technology behind the game, I'm more interested to the design and how it was made, something where players or viewers think whether if the colors or mechanics of the game was intentional or not.
