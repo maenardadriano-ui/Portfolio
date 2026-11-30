@@ -20,13 +20,13 @@ This methods are my ways when experiencing conflict towards work mates or collab
 ### Social Links
 <div align="left">
   <a href="[LINKEDIN](https://www.linkedin.com/in/john-maenard-adriano-84471b440/)" target="_blank">
-    <img src="https://shields.io" alt="LinkedIn" />
+    <img src="assets/img/3840px-LinkedIn_icon.svg.png" alt="LinkedIn" />
   </a>
   <a href="[DEVIANTART](https://www.deviantart.com/mythioss)" target="_blank">
-   <img src="https://shields.io" alt="Deviantart" />
+   <img src="assets/img/deviantart_logo_icon_186874.png" alt="Deviantart" />
   </a>
   <a href="[ArtStation](https://www.artstation.com/mythios_desu)" target="_blank">
-   <img src="https://shields.io" alt="Artstation" />
+   <img src="assets/img/free-artstation-icon-svg-downloa.png" alt="Artstation" />
   </a>
 </div>
 
