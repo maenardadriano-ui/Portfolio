@@ -84,6 +84,7 @@ For the Character UI, each character have unique sets of health and stats, from 
 - Having knowledge at creating complicated character descriptions and story concept with short stories.
 - Some that needs improvement is more knowledge for clothing and item design for specific era's like Steampunk or futuristic tech.
 - My Development Goals that would bring me close to my goal are:
+
   *Simple coding background knowledge to start.
   
   *Marketing to spread my passion and works further than just being a local game.
