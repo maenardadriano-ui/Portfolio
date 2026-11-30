@@ -25,14 +25,14 @@ This methods are my ways when experiencing conflict towards work mates or collab
 
 ### Character Designs
 CORA NARA
-![Cadaver Character Sheet](https://github.com/maenardadriano-ui/Portfolio/blob/b5d0ba048fc739c4d275efb26f8da3db0714b639/assets/img/Cora%20Nara%20Cadaver%20Sheet.png)
-![Lady Frog Character Sheet](https://github.com/maenardadriano-ui/Portfolio/blob/b5d0ba048fc739c4d275efb26f8da3db0714b639/assets/img/Cora%20Nara%20Lady%20Frog%20Sheet.png)
+![Cadaver Character Sheet](assets/img/Cora%20Nara%20Cadaver%20Sheet.png)
+![Lady Frog Character Sheet](assets/img/Cora%20Nara%20Lady%20Frog%20Sheet.png)
 
 MIST ALTERNATE
-![REDACT](https://github.com/maenardadriano-ui/Portfolio/blob/b5d0ba048fc739c4d275efb26f8da3db0714b639/assets/img/Redact%20OC%20sheet.png)
+![REDACT](assets/img/Redact%20OC%20sheet.png)
 
 YALIA
-![Fina Proudmore](https://github.com/maenardadriano-ui/Portfolio/blob/b5d0ba048fc739c4d275efb26f8da3db0714b639/assets/img/Yalia%20Character%20Sheet.png)
+![Fina Proudmore](assets/img/Yalia%20Character%20Sheet.png)
 
 ### Game Concept
 ## GAME POSTER
