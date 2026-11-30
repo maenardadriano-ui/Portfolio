@@ -1,14 +1,12 @@
 # John Maenard Adriano's Portfolio
 
-[About Me](#About_Me) | [Works and Journey](#MyLearningJourney&Works) | [Learning Projects](#MyTechLearning&Projects) | [Career & Direction](#MyGoalsCareer&Direction) | [Contacts](#Contacts)
+[About Me](#Introduction) | [My Learning Journey & Works](#Works) | [My Tech Learning & Projects](#Projects) | [My Goals Career & Direction](#Goals) | [Contacts](#Contacts)
 
-**Introduction**
+## Introduction
 Hi! My name is John Maenard Adriano. I am studying Gamification & Design at CIIT college to which I plan to create and design worlds with video games, telling stories and showcasing original character ideas. When I started this course, I believe to the words; Life is like a Video Game. It is very simple yet if you see it as an RPG or source managing or even world building type game, the meaning becomes more and more deeper. I see my world as a Gacha game, everything is by luck. Earn your currency in order to buy what you wanted, can be perfect or defective; Everything is by luck in my world. For me, I'm not really much interested to the technology behind the game, I'm more interested to the design and how it was made, something where players or viewers think whether if the colors or mechanics of the game was intentional or not.
-
-### About Me
 I chose the program Gamification & Design but specialize more to the Design aspect of my course. I'm not much of a tech wizard person but experiencing and seeing people's works is my best learning style as I learned this technique through my own art experience; from copying until perfection and with the help from my school I'll be able to accomplish my goals faster. Currently the skills I'm trying to develop is my time management and software skills. Lastly my career interest is to be a world builder or game designer for a video game.
 
-### My Learning Journey & Works
+### Works
 **Self Developments Works**
 [Self-Development 1](assets/img/John_Maenard_Adriano_Self_Development_Plan_1.pdf)
 This are my method regarding to managing my time and stress to develop self control whenever something overwhelms me or if my mentality is getting worse. Optimizing my productivity and maintain my responsibility by handling my deadlines better and a more healthy sleep schedule.
@@ -18,7 +16,7 @@ This are my method regarding to managing my time and stress to develop self cont
 This methods are my ways when experiencing conflict towards work mates or collaboration with other party. Handling disagreements or interactions by being calm, collective, and letting opinions out than just being a "Yes" man. Able to achieve results by not panicking, maintaining calm to my presentations and not worry to much about my results or being a perfectionist.
 ![Part 2](assets/img/Part_2.png)
 
-### My Tech Learning & Projects
+### Projects
 
 **Character Designs**
 CORA NARA
@@ -54,7 +52,7 @@ The Gameplay is a rogue like platformer game. The game can be played by 4 player
 For the Character UI, each character have unique sets of health and stats, from the Paladin having the most health and mana but long cooldown and the slowest of the group, The knight with medium health and mana with fast agility, Mage with the lowest health but more mana, and lastly the Berserker with the shortest health and mana, yet the fastest and most damage output out of all the group.
 ![Character UI](assets/img/Character_UI.jpg)
 
-### MY GOALS CAREER AND DIRECTION
+### GOALS
 - Causality: The new science of an old question - GSP Seminar, Fall 2021
 - Guest Lecture: Dimensionality Reduction - Big Data and Machine Learning for Scientific Discovery (PHYS 5336), Spring 2021
 - Guest Lecture: Fourier and Wavelet Transforms - Scientific Computing (PHYS 5315), Fall 2020
