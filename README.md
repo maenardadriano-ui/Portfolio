@@ -10,17 +10,13 @@ Currently the skills I'm trying to **develop is my time management and software 
 
 ### Works
 **Self Developments Works**
-[Self-Development 1](assets/img/John_Maenard_Adriano_Self_Development_Plan_1.pdf)
+[Get started with SQL Analytic and BI on Databricks](assets/img/Get_started_with_SQL_Analytic_and_BI_on_Databricks.pdf)
 
-This are my method regarding to managing my time and stress to develop self control whenever something overwhelms me or if my mentality is getting worse. Optimizing my productivity and maintain my responsibility by handling my deadlines better and a more healthy sleep schedule.
+![Part 1](assets/img/Get_started_with_SQL_Analytic_and_BI_on_Databricks.png)
 
-![Part 1](assets/img/Part_1.png)
+[Github Copilot Fundamentals](assets/img/Github_Copilot_Fundamentals.pdf)
 
-[Self-Development 2](assets/img/John_Maenard_Adriano_Self_Development_Plan_2.pdf)
-
-This methods are my ways when experiencing conflict towards work mates or collaboration with other party. Handling disagreements or interactions by being calm, collective, and letting opinions out than just being a "Yes" man. Able to achieve results by not panicking, maintaining calm to my presentations and not worry to much about my results or being a perfectionist.
-
-![Part 2](assets/img/Part_2.png)
+![Part 2](assets/img/Github_Copilot_Fundamentals.png)
 
 ### Projects
 
