@@ -10,6 +10,7 @@ Currently the skills I'm trying to **develop is my time management and software 
 
 ### Works
 **Self Developments Works**
+
 [Get started with SQL Analytic and BI on Databricks](assets/img/Get_started_with_SQL_Analytic_and_BI_on_Databricks.pdf)
 
 ![Part 1](assets/img/Get_started_with_SQL_Analytic_and_BI_on_Databricks.png)
