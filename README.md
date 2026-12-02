@@ -8,7 +8,7 @@ I'm more **interested to the design and how a game was made**, something where p
 I chose the program **Gamification & Design** but specialize more to the Design aspect of my course. I'm not much of a tech wizard person but I am open to learn how to properly code a game and someday make my own simple gam. **Experiencing and seeing people's works** is my best learning style as I learned this technique through my own art experience; from copying until perfection and with the help from my school I'll be able to accomplish my goals faster. 
 Currently the skills I'm trying to **develop is my time management and software skills** and proceeding to my **art commissions**. Lastly my career interest is to be a **world builder or game designer for a video game**. With in a past few months, I'm slowly learning how to **code a game**, these simple codes gives me more motivation to proceed to make a game.
 
-### Works
+## Works
 **Self Developments Works**
 
 [Get started with SQL Analytic and BI on Databricks](assets/img/Get_started_with_SQL_Analytic_and_BI_on_Databricks.pdf)
@@ -19,7 +19,7 @@ Currently the skills I'm trying to **develop is my time management and software 
 
 ![Part 2](assets/img/Github_Copilot_Fundamentals.png)
 
-### Projects
+## Projects
 
 **Character Designs**
 
@@ -76,7 +76,7 @@ The Gameplay is a rogue like platformer game. The game can be played by 4 player
 For the Character UI, each character have unique sets of health and stats, from the Paladin having the most health and mana but long cooldown and the slowest of the group, The knight with medium health and mana with fast agility, Mage with the lowest health but more mana, and lastly the Berserker with the shortest health and mana, yet the fastest and most damage output out of all the group.
 ![Character UI](assets/img/Character_UI.jpg)
 
-### GOALS
+## GOALS
 - My goal in life is to be included in creating a video game world, creating the characters, and designing structures to bring the game to life.
 - Having knowledge at creating complicated character descriptions and story concept with short stories.
 - Some that needs improvement is more knowledge for clothing and item design for specific era's like Steampunk or futuristic tech.
@@ -88,7 +88,7 @@ For the Character UI, each character have unique sets of health and stats, from 
   
   *Music and sound effects to bring the world to even more light.
 
-### Contacts
+## Contacts
 **Social Links**
 <div align="left">
   <a href="https://www.linkedin.com/in/john-maenard-adriano-84471b440/" target="_blank">
