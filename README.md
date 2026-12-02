@@ -1,6 +1,6 @@
 # John Maenard Adriano's Portfolio
 
-[About Me](#Introduction) | [My Learning Journey & Works](#Works) | [My Tech Learning & Projects](#Projects) | [My Goals & Career Direction](#Goals) | [Contacts](#Contacts)
+[About Me](#Introduction) | [Works](#Works) | [Projects](#Projects) | [Goals](#Goals) | [Contacts](#Contacts)
 
 ## Introduction
 Hi! My name is **John Maenard Adriano**. I am studying **Gamification & Design** at CIIT college to which I plan to create and design worlds with video games, telling stories and showcasing original character ideas. When I started this course, I believe to the words; Life is like a Video Game. 
