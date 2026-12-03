@@ -1,6 +1,6 @@
 # John Maenard Adriano's Portfolio
 
-[About Me](##introduction) | [Works](##works) | [Projects](##projects) | [Goals](##goals) | [Contacts](##contacts)
+[About Me](#introduction) | [Works](#works) | [Projects](#projects) | [Goals](#goals) | [Contacts](#contacts)
 
 ## Introduction
 Hi! My name is **John Maenard Adriano**. I am studying **Gamification & Design** at CIIT college to which I plan to create and design worlds with video games, telling stories and showcasing original character ideas. When I started this course, I believe to the words; Life is like a Video Game. 
@@ -76,31 +76,29 @@ The Gameplay is a rogue like platformer game. The game can be played by 4 player
 For the Character UI, each character have unique sets of health and stats, from the Paladin having the most health and mana but long cooldown and the slowest of the group, The knight with medium health and mana with fast agility, Mage with the lowest health but more mana, and lastly the Berserker with the shortest health and mana, yet the fastest and most damage output out of all the group.
 ![Character UI](assets/img/Character_UI.jpg)
 
-## GOALS
+## Goals
 - My goal in life is to be included in creating a video game world, creating the characters, and designing structures to bring the game to life.
 - Having knowledge at creating complicated character descriptions and story concept with short stories.
 - Some that needs improvement is more knowledge for clothing and item design for specific era's like Steampunk or futuristic tech.
 - My Development Goals that would bring me close to my goal are:
-
-  *Simple coding background knowledge to start.
-  
-  *Marketing to spread my passion and works further than just being a local game.
-  
-  *Music and sound effects to bring the world to even more light.
+  * Simple coding background knowledge to start.
+  * Marketing to spread my passion and works further than just being a local game.
+  * Music and sound effects to bring the world to even more light.
 
 ## Contacts
 **Social Links**
 <div align="left">
   <a href="https://www.linkedin.com/in/john-maenard-adriano-84471b440/" target="_blank">
-    <img src="assets/img/3840px-LinkedIn_icon.svg.png" alt="LinkedIn" />
+    <img src="assets/img/3840px-LinkedIn_icon.svg.png" alt="LinkedIn" width="32" height="32" />
   </a>
   <a href="https://www.deviantart.com/mythioss" target="_blank">
-   <img src="assets/img/deviantart_logo_icon_186874.png" alt="Deviantart" />
+    <img src="assets/img/deviantart_logo_icon_186874.png" alt="Deviantart" width="32" height="32" />
   </a>
   <a href="https://www.artstation.com/mythios_desu" target="_blank">
-   <img src="assets/img/free-artstation-icon-svg-downloa.png" alt="Artstation" />
+    <img src="assets/img/free-artstation-icon-svg-downloa.png" alt="Artstation" width="32" height="32" />
   </a>
 </div>
 
 [Links](https://linktr.ee/mythiosdesu)
-![Calling Card](/assets/img/BC_front.jpg)
+![Calling Card](assets/img/BC_front.jpg)
+```[cite: 1]
