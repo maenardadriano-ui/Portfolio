@@ -101,4 +101,3 @@ For the Character UI, each character have unique sets of health and stats, from 
 
 [Links](https://linktr.ee/mythiosdesu)
 ![Calling Card](assets/img/BC_front.jpg)
-```[cite: 1]
